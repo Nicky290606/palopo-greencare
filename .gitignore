@@ -1,0 +1,52 @@
+
+*.log
+.DS_Store
+Thumbs.db
+
+# Environment dan informasi rahasia
+.env
+.env.*
+!.env.example
+/auth.json
+
+# Dependensi
+/vendor
+/node_modules
+
+# Cache dan hasil build
+/public/build
+/public/hot
+/public/fonts-manifest.dev.json
+/.phpunit.cache
+.phpunit.result.cache
+
+# Penyimpanan publik
+/public/storage
+/storage/*.key
+/storage/pail
+/storage/logs/*
+
+# Cache Laravel
+/storage/framework/cache/data/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+/storage/framework/views/*
+
+# Cache bootstrap
+/bootstrap/cache/*.php
+
+# Editor dan IDE
+/.codex
+/.cursor/
+/.idea
+/.nova
+/.vscode
+/.zed
+/.phpactor.json
+
+# File konfigurasi lokal
+/.phpunit.result.cache
+_ide_helper.php
+Homestead.json
+Homestead.yaml
+/.nova
